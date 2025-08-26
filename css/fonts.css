@@ -1,0 +1,198 @@
+/* fonts.css */
+/* KyivType Sans - Regular (400) */
+@font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Regular2.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Regular3.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Regular-.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  /* KyivType Sans - Medium (500) */
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Medium2.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Medium3.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Medium-.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  /* KyivType Sans - SemiBold (600) - Using Heavy weights */
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Heavy.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Heavy2.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Heavy3.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Heavy-.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  /* KyivType Sans - Bold (700) */
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Bold2.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Bold3.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Bold-.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  /* KyivType Sans - ExtraBold (800) - Using Black weights */
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black2.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black3.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black-.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  /* KyivType Sans - Black (900) */
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black2.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black3.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'KyivType Sans';
+    src: url('../fonts/kyiv-type-sans/KyivTypeSans-Black-.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+  }

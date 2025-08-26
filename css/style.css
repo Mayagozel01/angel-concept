@@ -1,0 +1,220 @@
+@charset "UTF-8";
+.banner-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+   }
+
+  *,
+  *::after,
+  *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; }
+  
+    .container{
+      padding: 10px 40px;
+      background-color: rgba(17, 16, 16, 0.15);
+    backdrop-filter: blur(10px);
+  
+  }
+  
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; }
+
+.slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 1.5s ease-in-out; }
+
+.slide {
+  flex: 0 0 100%;
+  position: relative; 
+  }
+
+.slide::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1; 
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: inherit; 
+}
+
+.background-media {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; }
+
+.animated-bg {
+  animation: zoomAnimation 10s infinite; }
+
+@keyframes zoomAnimation {
+  0% {
+    transform: scale(1); }
+  50% {
+    transform: scale(1.1); }
+  100% {
+    transform: scale(1); } }
+
+.slide-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: white;
+  z-index: 10;
+  width: 100%; }
+
+.thumbnails {
+  position: absolute;
+  bottom: 20px;
+  left: 5%;
+  display: flex;
+  gap: 10px;
+  z-index: 20; }
+
+.thumbnail {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+
+}
+.thumbnail__content{
+  max-width: 130px;
+  display: flex;
+  background-color: rgba(17, 16, 16, 0.15);
+  backdrop-filter: blur(10px);
+  opacity: 0.6;
+  border-radius: 20px; 
+  padding: 4px;
+  overflow: hidden;
+}
+
+.thumbnail img {
+  height: 130px;
+  object-fit: cover;
+  border-radius: 20px;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.5s ease-in-out;
+  width: 124px;
+ }
+ .thumbnail__text{
+  width: 124px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 12px;
+  gap: 16px;
+  color: rgba(255, 255, 255, 1);
+
+ }
+ .thumbnail__text-num{
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 100%;
+  text-transform: uppercase;
+  padding: 5px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(213, 175, 98, 0.6);
+ }
+ .thumbnail__text-desc{
+  font-family: "KyivType Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 124%;
+  letter-spacing: -0.01rem;
+ }
+ .thumbnail.active {
+  width: auto;
+  opacity: 1; 
+}
+
+  .thumbnail.active .thumbnail__content{
+  background-color: rgba(255, 255, 255, 1);
+  backdrop-filter: none;
+  opacity: 1;
+  max-width: 260px!important;
+}
+
+
+.thumbnail.active img{
+  transform: scaleX(1);
+}
+.thumbnail.active .thumbnail__text{
+  color: rgba(27, 27, 27, 1);
+
+}
+.progress-line {
+  width: 100%;
+  height: 4px;
+  background-color: rgba(17, 16, 16, 0.15);
+  backdrop-filter: blur(10px);
+  
+  position: relative; }
+
+.progress {
+  width: 0;
+  height: 100%;
+  background: rgba(255, 255, 255, 1); }
+
+.thumbnail.active .progress {
+  animation: progress 6000ms linear forwards;
+  }
+
+@keyframes progress {
+  from {
+    width: 0; }
+  to {
+    width: 100%; } }
+
+/* Мобильные стили */
+@media (max-width: 768px) {
+  .thumbnails {
+    display: none;
+    /* Убираем thumbnails на мобильных */ }
+  .mobile-indicators {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 20; }
+  .indicator {
+    width: 40px;
+    height: 4px;
+    background: #ccc;
+    cursor: pointer;
+    position: relative; }
+  .indicator.active .progress {
+    animation: progress 6000ms linear forwards; } }
+
+/* Показываем индикаторы только на мобильных */
+.mobile-indicators {
+  display: none; }
+
+@media (max-width: 768px) {
+  .mobile-indicators {
+    display: flex; } }
+
+
